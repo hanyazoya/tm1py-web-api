@@ -1,0 +1,13 @@
+{
+    "api_auth": {
+        "auth_username": "auth_username",
+        "auth_password": "auth_password"
+    },
+    "tm1": {
+        "address": "127.0.0.1",
+        "port": 123,
+        "user": "IBM-PA-USER",
+        "password": "IBM-PA-PASS",
+        "ssl": true
+    }
+}
